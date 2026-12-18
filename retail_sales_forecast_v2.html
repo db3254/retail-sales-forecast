@@ -166,7 +166,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details open="" class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"C:/Users/david/Downloads/RRSFS.csv"</span>, <span class="at">na.strings =</span> <span class="st">"NA"</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"/RRSFS.csv"</span>, <span class="at">na.strings =</span> <span class="st">"NA"</span>)</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>df<span class="sc">$</span>observation_date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(df<span class="sc">$</span>observation_date)</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(<span class="fu">is.na</span>(df<span class="sc">$</span>RRSFS))  <span class="co"># one gap: Oct 2025 (delayed Census release)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1812,7 +1812,7 @@ BIC -2174.1586 -2162.1722 -2149.8396 -2130.0870</code></pre>
 <span id="cb106-43"><a href="#cb106-43" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb106-46"><a href="#cb106-46" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
 <span id="cb106-47"><a href="#cb106-47" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: load-data</span></span>
-<span id="cb106-48"><a href="#cb106-48" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"C:/Users/david/Downloads/RRSFS.csv"</span>, <span class="at">na.strings =</span> <span class="st">"NA"</span>)</span>
+<span id="cb106-48"><a href="#cb106-48" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"/RRSFS.csv"</span>, <span class="at">na.strings =</span> <span class="st">"NA"</span>)</span>
 <span id="cb106-49"><a href="#cb106-49" aria-hidden="true" tabindex="-1"></a>df<span class="sc">$</span>observation_date <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(df<span class="sc">$</span>observation_date)</span>
 <span id="cb106-50"><a href="#cb106-50" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb106-51"><a href="#cb106-51" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(<span class="fu">is.na</span>(df<span class="sc">$</span>RRSFS))  <span class="co"># one gap: Oct 2025 (delayed Census release)</span></span>
